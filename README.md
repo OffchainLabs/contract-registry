@@ -45,7 +45,7 @@ builds, such as a one-off or patched build, is added by hand as a
   ([Fingerprints](docs/data-format.md#fingerprints)).
 - `getVersion` looks up the code at an address and follows proxies and beacons to the
   implementation ([How `getVersion` works](#how-getversion-works)).
-- GitHub Actions publish new tags and changed branch heads every 15 minutes
+- GitHub Actions publish new tags and changed branch heads once a day
   ([Publishing](docs/publishing.md)).
 - A version is the earliest release in the registry's range that contains the code
   ([What a version means](docs/usage.md#what-a-version-means)).

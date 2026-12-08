@@ -4,7 +4,7 @@ How CI builds the source repos and publishes the registry, and the rules it chec
 
 Everything runs here ("pull" model); the source repos need no CI or credentials.
 
-- `publish.yml` (schedule, manual): builds every new `v*` tag in range (see
+- `publish.yml` (daily, manual): builds every new `v*` tag in range (see
   [Backfill](sources/README.md#backfill)), and the head of every `release-*` and `hotfix*` branch whose head has changed. Nothing else is built: not
   `main` or `develop`, and not a release or hotfix branch's earlier commits. Each new tag is built
   from scratch, with the build profile its commit selects. If its

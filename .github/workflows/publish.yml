@@ -7,8 +7,8 @@ name: publish
 
 on:
   schedule:
-    # O3 (open): polling interval not decided yet; ~15 minutes was suggested.
-    - cron: '*/15 * * * *'
+    # Daily, an hour before reconcile.yml (04:17 UTC).
+    - cron: '17 3 * * *'
   workflow_dispatch:
     inputs:
       source:

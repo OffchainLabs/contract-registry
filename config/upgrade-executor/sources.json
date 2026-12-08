@@ -17,7 +17,7 @@
   "contractRoles": {},
   "reviewedRangePairs": [],
   "testChains": null,
-  "reconcileGraceMinutes": 60,
+  "reconcileGraceMinutes": 1800,
   "builds": [
     {
       "name": "hardhat-0.8.16",

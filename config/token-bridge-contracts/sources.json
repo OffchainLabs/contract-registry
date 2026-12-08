@@ -29,7 +29,7 @@
   },
   "reviewedRangePairs": [],
   "testChains": { "deployer": "token-bridge-contracts", "when": { "descendantOf": ["v1.1.1"] } },
-  "reconcileGraceMinutes": 60,
+  "reconcileGraceMinutes": 1800,
   "builds": [
     {
       "name": "hardhat-0.6.11-oz3",

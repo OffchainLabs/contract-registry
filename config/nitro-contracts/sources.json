@@ -24,7 +24,7 @@
   },
   "reviewedRangePairs": [],
   "testChains": { "deployer": "nitro-contracts", "when": { "descendantOf": ["v3.2.0"] } },
-  "reconcileGraceMinutes": 60,
+  "reconcileGraceMinutes": 1800,
   "builds": [
     {
       "name": "hardhat-foundry-0.8.17",
